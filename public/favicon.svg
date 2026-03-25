@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#F0B90B"/>
-      <stop offset="100%" stop-color="#D4A20A"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="#111827"/>
-  <text x="32" y="46" font-family="Manrope,Arial,sans-serif" font-size="40" font-weight="800" fill="url(#g)" text-anchor="middle">M</text>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="none"></rect>
+  
+  <!-- Vertical bar -->
+  <rect x="40" y="30" width="30" height="140" fill="#199D69"></rect>
+
+  <!-- Top bar -->
+  <rect x="40" y="30" width="110" height="30" fill="#199D69"></rect>
+
+  <!-- Middle bar -->
+  <rect x="40" y="85" width="90" height="30" fill="#199D69"></rect>
 </svg>
