@@ -27,7 +27,7 @@ const Navbar = () => {
   className="h-16 w-16 rounded-full object-cover"
 />
           <span className="text-xl font-extrabold gold-text tracking-tight">
-           Mwangi FX
+           Dr FOREX
           </span>
         </Link>
 

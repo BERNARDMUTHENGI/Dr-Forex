@@ -8,10 +8,10 @@ const Footer = () => (
           alt="MushkertFX Logo"
           className="h-20 w-20 rounded-full object-cover"
         />
-        <span className="font-bold gold-text text-sm md:text-base">Mwangi FX</span>
+        <span className="font-bold gold-text text-sm md:text-base">Dr FOREX</span>
       </div>
 
-      <span>© {new Date().getFullYear()} Mwangi FX. All rights reserved.</span>
+      <span>© {new Date().getFullYear()} Dr FOREX. All rights reserved.</span>
       <span>Professional Gold Trading Signals</span>
     </div>
   </footer>
